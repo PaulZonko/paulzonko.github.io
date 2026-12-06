@@ -83,6 +83,14 @@ header p {
   border-radius: 50%;
   background: conic-gradient(transparent 0 240deg, var(--rose) 240deg);
 }
+.time-glyph {
+  flex: 0 0 1.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: var(--muted);
+}
+.time-glyph .glyph-present { fill: var(--rose); }
+.time-glyph .glyph-future { fill: none; stroke: var(--line); stroke-width: .85; }
 
 footer {
   padding-block: 1.4rem 2.25rem;
@@ -98,4 +106,7 @@ footer p + p { margin-block-start: .4rem; }
 @media (forced-colors: active) {
   .utility:focus-visible { outline-color: Highlight; }
   .dial { border-color: LinkText; }
+  .time-glyph { fill: CanvasText; forced-color-adjust: none; }
+  .time-glyph .glyph-present { fill: Highlight; }
+  .time-glyph .glyph-future { stroke: CanvasText; }
 }
